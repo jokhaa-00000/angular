@@ -9,4 +9,7 @@ import { Physician } from '../../data';
 })
 export class Card {
   item = input<Physician>();
+  addToFav(): void {
+    alert('Added to favorites!');
+  }
 }
