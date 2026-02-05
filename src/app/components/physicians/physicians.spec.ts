@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
 
-import { Physicians } from './physics';
+import { Physicians } from './physicians';
 
 describe('Physicians', () => {
   let component: Physicians;
@@ -8,12 +8,13 @@ describe('Physicians', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Physicians],
-    }).compileComponents();
+      imports: [Physicians]
+    })
+    .compileComponents();
 
     fixture = TestBed.createComponent(Physicians);
     component = fixture.componentInstance;
-    fixture.detectChanges();
+    await fixture.whenStable();
   });
 
   it('should create', () => {

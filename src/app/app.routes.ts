@@ -1,8 +1,8 @@
 import { Routes } from '@angular/router';
 import { Home } from './components/home/home';
-import { Physician } from './data';
+import { Physicians } from './components/physicians/physicians';
 
 export const routes: Routes = [
   { path: '', component: Home },
-  { path: 'physics', component: Physician },
+  { path: 'physicians', component: Physicians },
 ];

@@ -5,8 +5,8 @@ import { Card } from '../card/card';
 @Component({
   selector: 'app-physicians',
   imports: [Card],
-  templateUrl: './physics.html',
-  styleUrl: './physics.css',
+  templateUrl: './physicians.html',
+  styleUrl: './physicians.css',
 })
 export class Physicians {
   phisicians: Physician[] = [
