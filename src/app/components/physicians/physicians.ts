@@ -1,10 +1,11 @@
 import { Component } from '@angular/core';
 import { Physician } from '../../data';
 import { Card } from '../card/card';
+import { FormsModule } from '@angular/forms';
 
 @Component({
   selector: 'app-physicians',
-  imports: [Card],
+  imports: [Card, FormsModule],
   templateUrl: './physicians.html',
   styleUrl: './physicians.css',
 })
@@ -41,4 +42,11 @@ export class Physicians {
       formula: '\(E=h\nu \)',
     },
   ];
+  displayPhysicians: Physician[] = this.phisicians;
+  searchWord: string = '';
+  searchFilter(): void {
+    this.displayPhysicians = this.phisicians.filter((physician) =>
+      physician.fullName.toLowerCase().includes(this.searchWord.toLowerCase()),
+    );
+  }
 }

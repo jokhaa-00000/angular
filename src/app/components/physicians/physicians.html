@@ -1,5 +1,6 @@
+<input [(ngModel)]="searchWord" (keyup)="searchFilter()" name="" id="" type="text" />
 <div class="container">
-  @for (item of phisicians; track $index) {
-    <app-card></app-card>
+  @for (item of displayPhysicians; track $index) {
+    <app-card [item]="item"></app-card>
   }
 </div>
